@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/tailwind.css" />
+    <script src="./Eclipse.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+  <body class="font-ber">
+    <style>
+     
+      .menu div {
+        transition: 0.3s all linear;
+      }
+      .flex_Jus_Item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .menu-bar {
+  height: 0;
+  overflow: hidden;
+  transition: height 0.3s ease;
+}
+
+.menu-bar.open {
+  height: auto;
+  overflow: visible;
+}
+
+        </style>
+    <!-- <div id="event1" class="w-60 h-60 mx-auto my-10 overflow-hidden ">
+        <img class="w-full h-full object-cover" src="./images/gallary2.jpg" alt="" />
+    </div> -->
+      
+   
+    
+    <div class="min-w-[300px] bg-[var(--bg-color)] text-white">
+      <nav class="py-5 relative">
+        <header class="container-lg text-lg font-hindi">
+          <div class="flex md:block justify-between items-center">
+            <div class="md:hidden">
+              <img src="./images/logo.svg" alt="" class="w-28" />
+            </div>
+
+            <div class="hidden md:block">
+              <ul class="flex_Jus_Item">
+                <li class="under"><a href="#"> About</a></li>
+                <li class="under"><a href="#">Menu</a></li>
+                <li class="under"><a href="#">Resrvation</a></li>
+                <li class="">
+                  <img src="./images/logo.svg" alt="" class="w-28" />
+                </li>
+                <li class="under"><a href="#">News</a></li>
+                <li class="under"><a href="#">Hours&Location</a></li>
+                <li class="under"><a href="#">Email US</a></li>
+              </ul>
+            </div>
+
+            <div class="menu w-11 md:hidden">
+              <div class="w-full h-[2px] bg-white"></div>
+              <div class="w-full h-[2px] bg-white my-2"></div>
+              <div class="w-full h-[2px] bg-white"></div>
+            </div>
+          </div>
+        </header>
+        
+        <div class=" md:hidden absolute  bottom-[20] w-full  bg-[var(--bg-color)]  p-5 text-center z-[100] text-sm  ">
+          <ul id="menu-bar" class="flex flex-col gap-3  h-0 overflow-hidden  text-[10px] transition-all duration-300 border-x-2 border-purple-100 ">
+            <li class="under"><a href="#"> About</a></li>
+            <li class="under"><a href="#">Menu</a></li>
+            <li class="under"><a href="#">Resrvation</a></li>
+            <li class="under"><a href="#">News</a></li>
+            <li class="under"><a href="#">Hours&Location</a></li>
+            <li class="under"><a href="#">Email US</a></li>
+          </ul>
+        </div>
+      </nav>
+      
+
+      <section class="container-lg">
+        <div class="relative h-[90vh]">
+          <div class="w-full text-center absolute top-40 z-10">
+            <h1 class="text-[45px] md:text-[60px]">
+              Welcome to<br />
+              Eclipse Bistro
+            </h1>
+          </div>
+
+          <div
+            class="w-[360px] h-[434px] mx-auto absolute bottom-0 left-1/2 -translate-x-1/2 overflow-hidden rounded-tl-[170px] rounded-tr-[170px]">
+            <img class="w-full h-full" src="./images/center1.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+      <hr />
+      <section class="container-lg">
+        <div class="overflow-clip pl-14 md:pl-0 relative ">
+
+          <div class="absolute h-full  left-2 md:left-1/2 ">
+            <div class="absolute w-[2px] h-full bg-white opacity-30 z-10"></div>
+            <div class="whit_Line absolute w-[2px] h-0 bg-white top-0 z-20"></div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center pt-16 md:pt-20 relative">
+            <div class="absolute h-full -left-10 md:left-1/2 ">
+              <img class=" sticky top-[60Vh] mt-16 md:mt-20 bg-[var(--bg-color)] py-5 z-30 -translate-x-1/2 "
+              src="./images/icons8-star-32.png"
+              alt=""/>
+            </div>
+            <div class="">
+              <img src="./images/section2.jpg" alt="" />
+            </div>
+            <div class="">
+              <h1>About Eclipse</h1>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Suspendisse varius enim in eros elementum tristique. Duis
+                cursus, mi quis viverra ornare, eros dolor interdum nulla, ut
+                commodo diam libero vitae erat. Aenean faucibus nibh et justo
+                cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus
+                tristique posuere.
+              </p>
+            </div>
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center pt-16 md:pt-20 relative">
+            <div class="absolute h-full -left-10 md:left-1/2 ">
+              <img class=" sticky top-[60Vh] mt-16 md:mt-20 bg-[var(--bg-color)] py-5 z-30 -translate-x-1/2 "
+              src="./images/icons8-star-32.png"
+              alt=""/>
+            </div>
+
+            <div class="">
+              <img src="./images/section2.jpg" alt="" />
+            </div>
+            <div class="">
+              <h1>About Eclipse</h1>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Suspendisse varius enim in eros elementum tristique. Duis
+                cursus, mi quis viverra ornare, eros dolor interdum nulla, ut
+                commodo diam libero vitae erat. Aenean faucibus nibh et justo
+                cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus
+                tristique posuere.
+              </p>
+            </div>
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center pt-16 md:pt-20 relative">
+            <div class="absolute h-full -left-10 md:left-1/2 ">
+              <img class=" sticky top-[60Vh] mt-16 md:mt-20 bg-[var(--bg-color)] py-5 z-30 -translate-x-1/2 "
+              src="./images/icons8-star-32.png"
+              alt=""/>
+            </div>
+
+            <div class="">
+              <img src="./images/section2.jpg" alt="" />
+            </div>
+            <div class="">
+              <h1>About Eclipse</h1>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Suspendisse varius enim in eros elementum tristique. Duis
+                cursus, mi quis viverra ornare, eros dolor interdum nulla, ut
+                commodo diam libero vitae erat. Aenean faucibus nibh et justo
+                cursus id rutrum lorem imperdiet. Nunc ut sem vitae risus
+                tristique posuere.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        
+      </section>
+
+    </div>
+
+    <section class="h-screen"></section>
+    <section class="h-screen"></section>
+    <section class="h-screen"></section>
+  </body>
+</html>
